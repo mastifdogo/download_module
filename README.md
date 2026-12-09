@@ -60,7 +60,7 @@ dashboard notice), `lib/move.mjs` (the move into Documents), `ui/index.html` (th
 
 ```sh
 npm test                                              # node --test
-sh .claude/skills/ledger-module/scripts/check.sh      # Ledger's module checker (needs a Ledger checkout)
+sh scripts/check.sh                                   # Ledger's module checker (needs a Ledger checkout)
 ```
 
 Pushing a new `version` in `ledger-module.json` to `main` releases it
